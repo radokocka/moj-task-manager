@@ -1,0 +1,16 @@
+# Task Manager CLI - Python Requirements
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# The following standard library modules are used:
+# - json (JSON data handling)
+# - os (Operating system interface)
+# - argparse (Command-line argument parsing)
+# - datetime (Date and time handling)
+# - typing (Type hints support)
+
+# If you want to add development/testing tools, uncomment below:
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=5.0.0
+# mypy>=1.0.0
